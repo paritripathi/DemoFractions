@@ -1,0 +1,52 @@
+{
+  "version": "3.113.36519.0",
+  "course_id": "6Yr5owHtNkD",
+  "title": "DEMO 1(Fractions only)",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6eEzGIHhJEY",
+      "title": "Title",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6cAfYFFTqvY",
+      "title": "FRACTIONS",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6nA17brS6RX",
+      "title": "Pick One",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6R9TGq8o4Ge",
+      "title": "Pick Many",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "5ukq9IFlnAM",
+      "title": "Drag and Drop",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "5tobVLC3F46",
+      "title": "Results Slide",
+      "scene_index": "1.6"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1540,
+    "height": 838
+  },
+  "stage": {
+    "width": 1280,
+    "height": 720
+  }
+}
